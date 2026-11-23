@@ -1,10 +1,8 @@
-numbers=[23,4,5,52,2]
+numbers=[23,11,33,4]
 
-for _ in numbers[0:]:
-    
-    if _[0]>_[1]:
-        print(f'{a} is bigger than{b}')
+i=numbers[0]
+for _ in numbers[1:]:
+    if _>i:
+        print(_)
 
-    else:
-        print(f'{a} isnot bigger than {b}')
-        
+    i=_
